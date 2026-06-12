@@ -1,0 +1,50 @@
+{
+  "name": "talkreel",
+  "version": "1.0.0",
+  "description": "Starter kit for turning 9:16 talking-head recordings into subtitled, on-brand social videos with Remotion. Built to be driven by a coding agent (Claude Code, Codex).",
+  "private": true,
+  "license": "MIT",
+  "author": "Andreas Anastasiades (https://github.com/andreasanastas)",
+  "type": "module",
+  "keywords": [
+    "remotion",
+    "react",
+    "video",
+    "subtitles",
+    "karaoke-captions",
+    "social-video",
+    "reels",
+    "talking-head",
+    "ai-agent",
+    "claude-code",
+    "codex"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/andreasanastas/talkreel.git"
+  },
+  "homepage": "https://github.com/andreasanastas/talkreel#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render",
+    "transcribe": "node scripts/transcribe.mjs",
+    "build-transcript": "node scripts/build-transcript.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.409",
+    "@remotion/cli": "4.0.409",
+    "@remotion/media-utils": "4.0.409",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.409"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.9",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.7.0"
+  }
+}

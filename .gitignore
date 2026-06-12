@@ -1,0 +1,10 @@
+node_modules/
+out/
+.env
+
+# Generated intermediates — keep the source video + the generated transcript.ts,
+# but these are reproducible and large/noisy.
+*.wav
+*.mp3
+transcripts-json/
+.DS_Store

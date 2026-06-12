@@ -1,0 +1,26 @@
+{
+  "name": "Example Brand",
+  "language": "en",
+  "colors": {
+    "primary": "#2d9737",
+    "accent": "#9bcc50",
+    "darkBg": "#0a0a12",
+    "text": "#ffffff",
+    "mutedText": "#a0a0a0",
+    "cardBg": "rgba(15, 15, 25, 0.92)"
+  },
+  "fonts": {
+    "family": "Inter, -apple-system, BlinkMacSystemFont, sans-serif"
+  },
+  "subtitle": {
+    "highlight": "#9bcc50",
+    "fontSize": 64,
+    "fontWeight": 800,
+    "bottom": "6%"
+  },
+  "logo": "logo.svg",
+  "lexicon": {
+    "example brand": "Example Brand",
+    "exampelbrand": "Example Brand"
+  }
+}
