@@ -6,6 +6,12 @@ A starter kit for turning **9:16 recordings of people** into polished, subtitled
 
 Built on [Remotion](https://www.remotion.dev/) (React for video).
 
+<p align="center">
+  <img src="./docs/example.gif" alt="talkreel ExampleVideo — karaoke subtitles, stat cutaway, and CTA over a 9:16 talking-head placeholder" width="270" />
+</p>
+
+<p align="center"><sub>The bundled <code>ExampleVideo</code>, rendered with zero assets — <a href="./docs/example.mp4">watch the full-quality MP4</a>. Reproduce it with <code>npm run render -- ExampleVideo out/example.mp4</code>.</sub></p>
+
 > ### 🤖 Best paired with a coding agent
 > talkreel is designed to be **driven by a coding agent** — [Claude Code](https://www.anthropic.com/claude-code), [Codex](https://openai.com/codex), Cursor, or any agent. Point it at [`AGENTS.md`](./AGENTS.md) (its operating manual) and it has everything it needs to transcribe your clip, plan the beats, build the cutaway scenes, and render the video. You direct; the agent does the wiring.
 
